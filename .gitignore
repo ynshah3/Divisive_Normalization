@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# experiment outputs and checkpoints
+run/
+*.pth
+*.pt
+
+# datasets
+data/
+*.tar
+
+__pycache__/
